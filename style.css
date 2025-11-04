@@ -1,0 +1,74 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 6.5rem);
+    grid-gap: 10px;
+    
+}
+
+
+.container div {
+    text-align: center;
+}
+
+.div1 {
+    display: grid;
+    align-items: center;
+    background-color: rgb(30, 155, 155);
+    grid-column-start: 1;
+    grid-column-end: 9;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+.div2 {
+    background-color: rgb(124, 49, 49);
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 2;
+    grid-row-end: 8;
+    display: grid;
+    align-items: center;
+}
+
+.div3 {
+    background-color: rgb(127, 150, 105);
+    grid-column-start:2 ;
+    grid-column-end:7 ;
+    grid-row-start: 2;
+    grid-row-end: 8;
+    display: grid;
+    align-items: center;
+
+}
+
+.div4 {
+    background-color: rgb(207, 91, 114);
+    grid-column-start:7 ;
+    grid-column-end: 9;
+    grid-row-start:2 ;
+    grid-row-end: 4;
+    display: grid;
+    align-items: center;
+}
+
+.div5 {
+    background-color: rgb(163, 163, 8);
+    grid-column-start:7 ;
+    grid-column-end: 9;
+    grid-row-start: 4;
+    grid-row-end: 8;
+    display: grid;
+    align-items: center;
+    
+}
+
+.div6 {
+    background-color: teal;
+    grid-column-start:1 ;
+    grid-column-end: 9;
+    grid-row-start: 8;
+    grid-row-end: 9;
+    display: grid;
+    align-items: center;
+}
